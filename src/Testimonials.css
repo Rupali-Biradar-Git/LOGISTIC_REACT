@@ -1,0 +1,24 @@
+.john{
+    font-size: 18px;
+}
+
+.testi-div{
+    margin-top: 75px;
+}
+
+.testi-para{
+    font-weight: lighter;
+    font-size: 17px;
+    width: 50%;
+}
+
+.hr{
+    color: rgb(95, 95, 95);
+}
+
+@media (min-width: 992px){
+    .testi-para{
+        width: 40%;
+        padding-bottom: 40px;
+    }
+}

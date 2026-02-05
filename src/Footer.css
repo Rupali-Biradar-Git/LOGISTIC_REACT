@@ -1,0 +1,75 @@
+:root{
+    --footerSec : #333333;
+    --yellow : #F89D13;
+}
+
+li {
+    list-style: none;
+}
+
+.foot-sec{
+    height: auto;
+    background-color: var(--footerSec);
+}
+
+.whiteText{
+    color: rgba(255, 255, 255, 0.686);
+}
+
+.form-control {
+    background-color: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.686);
+}
+
+.btn {
+    --bs-btn-bg: var(--yellow);
+    --bs-btn-border-width: var(--yellow);
+    --bs-btn-border-color: transparent;
+}
+
+.btn:hover {
+    color: var(--bs-btn-hover-color);
+    background-color: #f89d1394;
+    border-color: var(--bs-btn-hover-border-color);
+}
+
+.email-input::-webkit-input-placeholder{
+    color: rgba(255, 255, 255, 0.519);
+}
+
+.div-one, .div-two, .div-three, .div-four, .div-five{
+    width: 100%;
+    padding-top: 35px;
+}
+.lineHeight{
+    line-height: 40px;
+}
+
+.hrx{
+    padding-bottom: 40px;
+}
+
+@media(min-width:768px){
+    .div-one, .div-two, .div-three{
+        width: 30%;
+    }
+    .div-four, .div-five{
+        width: 50%;
+    }
+    .foot-sec{
+        height: 95vh;
+    }
+    .cont-div{
+        margin-top: 85px;
+    }
+}
+
+@media(min-width:992px){
+    .div-one, .div-two, .div-three, .div-four, .div-five{
+        width: 20%;
+    }
+    .foot-sec{
+        height: 80vh;
+    }
+}
+

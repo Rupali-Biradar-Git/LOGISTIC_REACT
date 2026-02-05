@@ -1,0 +1,73 @@
+:root{
+    --yellow : #F89D13;
+    --white : white;
+}
+
+.logistics{
+    font-family: sans-serif;
+    font-size: 30px;
+}
+
+.navbar-nav {
+    --bs-nav-link-hover-color: var(--yellow);
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.herosec{
+    background-image:  linear-gradient(rgba(0, 0, 0, 0.486), rgba(0, 0, 0, 0.486)),url(../public/assets/images/background/hero_bg_1.jpg);
+    /* background-position: center; */
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.get-started{
+    background-color: var(--yellow);
+    border-radius: 0;
+    letter-spacing: 3px;
+    font-size: 16px;
+    padding: 20px 50px;
+    color: var(--white);
+    font-weight: 400;
+}
+
+.get-started:hover{
+    background-color: transparent !important;
+    border: 2px solid var(--white) !important;
+    color: var(--white) !important;
+}
+
+.hero-heading{
+    margin: 100px auto ;
+}
+
+.getStarted-div{
+    padding-bottom: 100px;
+}
+
+.dropdown-menu {
+    --bs-dropdown-border-color: var(--yellow) !important;
+    --bs-dropdown-border-radius: 0;
+    --bs-dropdown-border-width: 2px !important;
+}
+
+@media (min-width: 992px){
+    .herosec{
+        height: 100vh;
+    }
+    .hero-heading{
+        width: 80%;
+    }
+    .hero-heading{
+        margin: 0px auto ;
+    }
+}
+@media (min-width: 1400px){
+    .hero-heading{
+        width: 50%;
+    }
+}

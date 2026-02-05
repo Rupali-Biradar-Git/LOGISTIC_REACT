@@ -1,0 +1,76 @@
+:root{
+    --yellow : #F89D13;
+    --white : white;
+    --black : black;
+}
+
+.getStarted{
+    background-color: var(--yellow);
+    border-radius: 0;
+    letter-spacing: 3px;
+    font-size: 16px;
+    padding: 15px 60px;
+    color: var(--white);
+    font-weight: 400;
+}
+
+.getStarted:hover{
+    background-color: transparent !important;
+    border: 2px solid black !important;
+    color: black !important;
+}
+
+.try-yourself{
+    font-size: 35px;
+    font-weight: 350;
+    padding-top: 35px;
+}
+
+.btn-block{
+    padding-top: 75px;
+}
+
+.divRow{
+    padding-top: 75px;
+}
+
+.warehouse-heading{
+    color: #F89D13;
+    font-size: 22px;
+    padding-top: 15px;
+    font-weight: 400;
+    padding-bottom: 10px;
+}
+
+.wh-para{
+    font-size: 14px;
+    color: grey;
+}
+
+.wh-span{
+    font-size: 14px;
+    color: #F89D13;
+}
+
+.wh-lorem{
+    padding-top: 15px;
+    font-size: 17px;
+}
+
+.hr{
+    margin-top: 80px;
+    color: rgb(95, 95, 95);
+}
+
+.blog-img{
+    padding-top: 15px;
+}
+
+@media (min-width:768px){
+    .try-yourself{
+        padding-top: 85px;
+    }
+    .hr{
+        margin-top: 105px;
+    }
+}
